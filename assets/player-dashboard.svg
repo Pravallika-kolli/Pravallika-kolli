@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-label="Player Profile, Skill Power Levels, and Developer Focus Dashboard">
+  <defs>
+    <linearGradient id="dashBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0A1026"/>
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1631"/>
+      <stop offset="100%" stop-color="#080E22"/>
+    </linearGradient>
+    <linearGradient id="topCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="topPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="topTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <radialGradient id="radarFill" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.20"/>
+    </radialGradient>
+    <filter id="glowNode" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="1200" height="416" rx="14" fill="url(#dashBg)" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- ================= PANEL A: CHARACTER PROFILE ================= -->
+  <g transform="translate(18, 18)">
+    <rect x="0" y="0" width="372" height="380" rx="12" fill="url(#panelBg)" stroke="#00F0FF" stroke-opacity="0.52" stroke-width="1.3"/>
+    <rect x="0" y="0" width="372" height="4" rx="2" fill="url(#topCyan)"/>
+
+    <!-- Header -->
+    <text x="20" y="30" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#00F0FF">PANEL A // CHARACTER PROFILE</text>
+    <circle cx="348" cy="26" r="3.5" fill="#00F0FF" opacity="0.85"/>
+    <line x1="20" y1="44" x2="352" y2="44" stroke="#1E3A5F" stroke-width="1"/>
+
+    <!-- Hex Avatar Emblem -->
+    <g transform="translate(56, 86)">
+      <polygon points="0,-28 24.2,-14 24.2,14 0,28 -24.2,14 -24.2,-14" fill="#0B1633" stroke="#00F0FF" stroke-width="1.6"/>
+      <polygon points="0,-21 18.2,-10.5 18.2,10.5 0,21 -18.2,10.5 -18.2,-10.5" fill="#00F0FF" fill-opacity="0.10" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="15" font-weight="800" letter-spacing="1" fill="#E0F2FE">PK</text>
+    </g>
+    <text x="96" y="79" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">Pravallika Kolli</text>
+    <text x="96" y="100" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.5" letter-spacing="1.2" fill="#67E8F9">PLAYER 01 &#183; FRESHER</text>
+    <line x1="20" y1="126" x2="352" y2="126" stroke="#172554" stroke-width="1"/>
+
+    <!-- Key-Value Rows -->
+    <g font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.5">
+      <!-- Name -->
+      <rect x="20" y="140" width="332" height="28" rx="5" fill="#070E21" fill-opacity="0.8"/>
+      <text x="32" y="158" fill="#64748B" letter-spacing="0.8">NAME</text>
+      <text x="340" y="158" text-anchor="end" fill="#E2E8F0" font-weight="600">Pravallika Kolli</text>
+
+      <!-- Class -->
+      <text x="32" y="189" fill="#64748B" letter-spacing="0.8">CLASS</text>
+      <text x="340" y="189" text-anchor="end" fill="#67E8F9" font-weight="600">Python Developer</text>
+
+      <!-- Education -->
+      <rect x="20" y="201" width="332" height="28" rx="5" fill="#070E21" fill-opacity="0.8"/>
+      <text x="32" y="219" fill="#64748B" letter-spacing="0.8">EDUCATION</text>
+      <text x="340" y="219" text-anchor="end" fill="#E2E8F0" font-weight="600">B.Tech CSE</text>
+
+      <!-- Graduation -->
+      <text x="32" y="250" fill="#64748B" letter-spacing="0.8">GRADUATION</text>
+      <text x="340" y="250" text-anchor="end" fill="#E2E8F0" font-weight="600">2026</text>
+
+      <!-- Location -->
+      <rect x="20" y="262" width="332" height="28" rx="5" fill="#070E21" fill-opacity="0.8"/>
+      <text x="32" y="280" fill="#64748B" letter-spacing="0.8">LOCATION</text>
+      <text x="340" y="280" text-anchor="end" fill="#E2E8F0" font-weight="600">Hyderabad, India</text>
+
+      <!-- Experience -->
+      <text x="32" y="311" fill="#64748B" letter-spacing="0.8">EXPERIENCE</text>
+      <text x="340" y="311" text-anchor="end" fill="#2DD4BF" font-weight="600">Fresher</text>
+    </g>
+
+    <!-- Current Mission Highlight Box -->
+    <rect x="20" y="324" width="332" height="40" rx="7" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="32" y="340" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.2" letter-spacing="1.4" fill="#C084FC" font-weight="700">CURRENT MISSION</text>
+    <text x="32" y="356" font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5" font-weight="600" fill="#F3E8FF">First Software Engineering Job</text>
+  </g>
+
+  <!-- ================= PANEL B: SKILL POWER LEVELS ================= -->
+  <g transform="translate(408, 18)">
+    <rect x="0" y="0" width="408" height="380" rx="12" fill="url(#panelBg)" stroke="#A855F7" stroke-opacity="0.52" stroke-width="1.3"/>
+    <rect x="0" y="0" width="408" height="4" rx="2" fill="url(#topPurple)"/>
+
+    <!-- Header -->
+    <text x="20" y="30" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#C084FC">PANEL B // SKILL POWER LEVELS</text>
+    <circle cx="384" cy="26" r="3.5" fill="#A855F7" opacity="0.85"/>
+    <line x1="20" y1="44" x2="388" y2="44" stroke="#1E3A5F" stroke-width="1"/>
+
+    <!-- Row 1: Programming -->
+    <g transform="translate(20, 56)">
+      <rect x="0" y="0" width="368" height="45" rx="7" fill="#070E21" stroke="#1E3A5F" stroke-width="0.9"/>
+      <rect x="0" y="8" width="3" height="29" rx="1.5" fill="#00F0FF"/>
+      <text x="14" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#E2E8F0">PROGRAMMING</text>
+      <text x="14" y="35" font-family="'Segoe UI', 'Inter', sans-serif" font-size="11" fill="#94A3B8">Python, JavaScript, SQL</text>
+      <rect x="268" y="12" width="88" height="21" rx="4" fill="#00F0FF" fill-opacity="0.14" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="312" y="26" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.9" fill="#67E8F9">PRACTICING</text>
+    </g>
+
+    <!-- Row 2: Backend -->
+    <g transform="translate(20, 108)">
+      <rect x="0" y="0" width="368" height="45" rx="7" fill="#070E21" stroke="#1E3A5F" stroke-width="0.9"/>
+      <rect x="0" y="8" width="3" height="29" rx="1.5" fill="#3B82F6"/>
+      <text x="14" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#E2E8F0">BACKEND</text>
+      <text x="14" y="35" font-family="'Segoe UI', 'Inter', sans-serif" font-size="11" fill="#94A3B8">Django, FastAPI, REST APIs, DRF</text>
+      <rect x="268" y="12" width="88" height="21" rx="4" fill="#A855F7" fill-opacity="0.15" stroke="#A855F7" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="312" y="26" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.9" fill="#D8B4FE">LEARNING</text>
+    </g>
+
+    <!-- Row 3: Frontend -->
+    <g transform="translate(20, 160)">
+      <rect x="0" y="0" width="368" height="45" rx="7" fill="#070E21" stroke="#1E3A5F" stroke-width="0.9"/>
+      <rect x="0" y="8" width="3" height="29" rx="1.5" fill="#2DD4BF"/>
+      <text x="14" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#E2E8F0">FRONTEND</text>
+      <text x="14" y="35" font-family="'Segoe UI', 'Inter', sans-serif" font-size="11" fill="#94A3B8">HTML, CSS, JavaScript, React</text>
+      <rect x="268" y="12" width="88" height="21" rx="4" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="312" y="26" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.9" fill="#5EEAD4">FAMILIAR</text>
+    </g>
+
+    <!-- Row 4: Database -->
+    <g transform="translate(20, 212)">
+      <rect x="0" y="0" width="368" height="45" rx="7" fill="#070E21" stroke="#1E3A5F" stroke-width="0.9"/>
+      <rect x="0" y="8" width="3" height="29" rx="1.5" fill="#38BDF8"/>
+      <text x="14" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#E2E8F0">DATABASE</text>
+      <text x="14" y="35" font-family="'Segoe UI', 'Inter', sans-serif" font-size="9.2" fill="#94A3B8">MySQL, PostgreSQL, MongoDB, SQLite, Supabase</text>
+      <rect x="268" y="12" width="88" height="21" rx="4" fill="#A855F7" fill-opacity="0.15" stroke="#A855F7" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="312" y="26" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.9" fill="#D8B4FE">LEARNING</text>
+    </g>
+
+    <!-- Row 5: AI -->
+    <g transform="translate(20, 264)">
+      <rect x="0" y="0" width="368" height="45" rx="7" fill="#070E21" stroke="#1E3A5F" stroke-width="0.9"/>
+      <rect x="0" y="8" width="3" height="29" rx="1.5" fill="#A855F7"/>
+      <text x="14" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#E2E8F0">AI / GENAI</text>
+      <text x="14" y="35" font-family="'Segoe UI', 'Inter', sans-serif" font-size="8.9" fill="#94A3B8">LLM, GenAI, RAG, LangChain, LangGraph, Prompt Eng.</text>
+      <rect x="268" y="12" width="88" height="21" rx="4" fill="#A855F7" fill-opacity="0.15" stroke="#A855F7" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="312" y="26" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.9" fill="#D8B4FE">LEARNING</text>
+    </g>
+
+    <!-- Row 6: Tools -->
+    <g transform="translate(20, 316)">
+      <rect x="0" y="0" width="368" height="45" rx="7" fill="#070E21" stroke="#1E3A5F" stroke-width="0.9"/>
+      <rect x="0" y="8" width="3" height="29" rx="1.5" fill="#00F0FF"/>
+      <text x="14" y="19" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#E2E8F0">TOOLS</text>
+      <text x="14" y="35" font-family="'Segoe UI', 'Inter', sans-serif" font-size="11" fill="#94A3B8">Git, GitHub, VS Code, Postman, Docker</text>
+      <rect x="268" y="12" width="88" height="21" rx="4" fill="#00F0FF" fill-opacity="0.14" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="312" y="26" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.2" font-weight="700" letter-spacing="0.9" fill="#67E8F9">PRACTICING</text>
+    </g>
+  </g>
+
+  <!-- ================= PANEL C: DEVELOPER FOCUS ================= -->
+  <g transform="translate(834, 18)">
+    <rect x="0" y="0" width="348" height="380" rx="12" fill="url(#panelBg)" stroke="#2DD4BF" stroke-opacity="0.52" stroke-width="1.3"/>
+    <rect x="0" y="0" width="348" height="4" rx="2" fill="url(#topTeal)"/>
+
+    <!-- Header -->
+    <text x="20" y="30" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#2DD4BF">PANEL C // DEVELOPER FOCUS</text>
+    <circle cx="324" cy="26" r="3.5" fill="#2DD4BF" opacity="0.85"/>
+    <line x1="20" y1="44" x2="328" y2="44" stroke="#1E3A5F" stroke-width="1"/>
+
+    <!-- Balanced Pentagon Focus Radar (qualitative focus areas, NOT measured scores) -->
+    <!-- Center (174, 196), radius 78 -->
+    <g transform="translate(174, 196)">
+      <!-- Concentric Pentagon Rings -->
+      <polygon points="0,-78 74.2,-24.1 45.8,63.1 -45.8,63.1 -74.2,-24.1" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+      <polygon points="0,-58.5 55.6,-18.1 34.4,47.3 -34.4,47.3 -55.6,-18.1" fill="none" stroke="#1E3A5F" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <polygon points="0,-39 37.1,-12.1 22.9,31.6 -22.9,31.6 -37.1,-12.1" fill="none" stroke="#1E3A5F" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <polygon points="0,-19.5 18.5,-6 11.5,15.8 -11.5,15.8 -18.5,-6" fill="none" stroke="#1E3A5F" stroke-width="0.7"/>
+
+      <!-- Axis Spokes -->
+      <g stroke="#1E3A5F" stroke-width="0.9">
+        <line x1="0" y1="0" x2="0" y2="-78"/>
+        <line x1="0" y1="0" x2="74.2" y2="-24.1"/>
+        <line x1="0" y1="0" x2="45.8" y2="63.1"/>
+        <line x1="0" y1="0" x2="-45.8" y2="63.1"/>
+        <line x1="0" y1="0" x2="-74.2" y2="-24.1"/>
+      </g>
+
+      <!-- Uniform Focus Polygon (symmetrical — represents equal qualitative focus domains, zero fake scores) -->
+      <polygon points="0,-60 57.1,-18.5 35.3,48.5 -35.3,48.5 -57.1,-18.5" fill="url(#radarFill)" stroke="url(#topCyan)" stroke-width="1.8"/>
+
+      <!-- Vertex Nodes -->
+      <circle cx="0" cy="-60" r="4.2" fill="#00F0FF" filter="url(#glowNode)"/>
+      <circle cx="57.1" cy="-18.5" r="4.2" fill="#38BDF8" filter="url(#glowNode)"/>
+      <circle cx="35.3" cy="48.5" r="4.2" fill="#A855F7" filter="url(#glowNode)"/>
+      <circle cx="-35.3" cy="48.5" r="4.2" fill="#C084FC" filter="url(#glowNode)"/>
+      <circle cx="-57.1" cy="-18.5" r="4.2" fill="#2DD4BF" filter="url(#glowNode)"/>
+      <circle cx="0" cy="0" r="3" fill="#E2E8F0" opacity="0.8"/>
+
+      <!-- Axis Labels -->
+      <g font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.4" font-weight="700" letter-spacing="0.4" fill="#CBD5E1">
+        <text x="0" y="-100" text-anchor="middle" fill="#67E8F9">BACKEND</text>
+        <text x="0" y="-88" text-anchor="middle" fill="#94A3B8" font-weight="400" font-size="8.4">DEVELOPMENT</text>
+
+        <text x="86" y="-26" text-anchor="start" fill="#7DD3FC">PYTHON</text>
+        <text x="86" y="-14" text-anchor="start" fill="#94A3B8" font-weight="400" font-size="8.4">PROGRAMMING</text>
+
+        <text x="54" y="78" text-anchor="middle" fill="#D8B4FE">GENERATIVE</text>
+        <text x="54" y="90" text-anchor="middle" fill="#94A3B8" font-weight="400" font-size="8.4">AI</text>
+
+        <text x="-54" y="78" text-anchor="middle" fill="#C4B5FD">PROBLEM</text>
+        <text x="-54" y="90" text-anchor="middle" fill="#94A3B8" font-weight="400" font-size="8.4">SOLVING</text>
+
+        <text x="-86" y="-26" text-anchor="end" fill="#5EEAD4">DATABASE</text>
+        <text x="-86" y="-14" text-anchor="end" fill="#94A3B8" font-weight="400" font-size="8.4">ENGINEERING</text>
+      </g>
+    </g>
+
+    <!-- Honest Caption -->
+    <rect x="20" y="328" width="308" height="36" rx="6" fill="#070E21" stroke="#1E3A5F" stroke-width="0.9"/>
+    <text x="174" y="344" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.5" letter-spacing="0.8" fill="#5EEAD4">CORE FOCUS MAP // QUALITATIVE</text>
+    <text x="174" y="357" text-anchor="middle" font-family="'Segoe UI', 'Inter', sans-serif" font-size="9.8" fill="#64748B">Represents active interests, not measured scores.</text>
+  </g>
+</svg>

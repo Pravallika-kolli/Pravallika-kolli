@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 44" width="186" height="44" role="img" aria-label="GitHub">
+  <defs>
+    <linearGradient id="btnGh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061A2C"/>
+      <stop offset="100%" stop-color="#0A2A3F"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="183" height="41" rx="8" fill="url(#btnGh)" stroke="#00F0FF" stroke-width="1.5"/>
+  <g transform="translate(23, 22) scale(0.82)">
+    <path d="M 0 -11 C -6.1 -11 -11 -6.1 -11 0 C -11 4.9 -7.8 9 -3.5 10.4 C -2.9 10.5 -2.7 10.2 -2.7 9.8 L -2.7 7.9 C -5.8 8.6 -6.5 6.4 -6.5 6.4 C -7 5.1 -7.7 4.7 -7.7 4.7 C -8.7 4 -7.6 4 -7.6 4 C -6.5 4.1 -5.9 5.2 -5.9 5.2 C -4.9 6.9 -3.3 6.4 -2.6 6.1 C -2.5 5.4 -2.2 4.9 -1.9 4.6 C -4.3 4.3 -6.9 3.4 -6.9 -0.8 C -6.9 -2 -6.5 -3 -5.8 -3.8 C -5.9 -4.1 -6.3 -5.2 -5.7 -6.6 C -5.7 -6.6 -4.8 -6.9 -2.7 -5.5 C -1.8 -5.7 -0.9 -5.9 0 -5.9 C 0.9 -5.9 1.8 -5.7 2.7 -5.5 C 4.8 -6.9 5.7 -6.6 5.7 -6.6 C 6.3 -5.2 5.9 -4.1 5.8 -3.8 C 6.5 -3 6.9 -2 6.9 -0.8 C 6.9 3.4 4.3 4.3 1.9 4.6 C 2.3 4.9 2.7 5.6 2.7 6.7 L 2.7 9.8 C 2.7 10.2 2.9 10.5 3.5 10.4 C 7.8 9 11 4.9 11 0 C 11 -6.1 6.1 -11 0 -11 Z" fill="#67E8F9"/>
+  </g>
+  <text x="106" y="26.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#ECFEFF">GITHUB</text>
+</svg>

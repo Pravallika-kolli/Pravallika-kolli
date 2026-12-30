@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 296" width="1200" height="296" role="img" aria-label="Active Training Learning Roadmap - Four Phases">
+  <defs>
+    <linearGradient id="rmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0A1026"/>
+    </linearGradient>
+    <linearGradient id="pCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1631"/>
+      <stop offset="100%" stop-color="#070D20"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="296" rx="14" fill="url(#rmBg)" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Top Header Note -->
+  <text x="600" y="30" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#67E8F9">ACTIVE LEARNING AREAS // ONGOING SKILL DEVELOPMENT</text>
+  <line x1="380" y1="42" x2="820" y2="42" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- ================= PHASE 01 ================= -->
+  <g transform="translate(22, 60)">
+    <rect x="0" y="0" width="268" height="206" rx="11" fill="url(#pCard)" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="0" y="0" width="268" height="4" rx="2" fill="#00F0FF"/>
+    <text x="18" y="28" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="1.6" fill="#00F0FF">PHASE 01</text>
+    <text x="18" y="50" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#F8FAFC">PROGRAMMING</text>
+    <text x="18" y="67" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#67E8F9">FOUNDATION</text>
+    <line x1="18" y1="79" x2="250" y2="79" stroke="#1E3A5F" stroke-width="1"/>
+    <g font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" fill="#CBD5E1">
+      <text x="18" y="102"><tspan fill="#00F0FF">&#9656;</tspan> Python</text>
+      <text x="18" y="122"><tspan fill="#00F0FF">&#9656;</tspan> OOP</text>
+      <text x="18" y="142"><tspan fill="#00F0FF">&#9656;</tspan> Data Structures</text>
+      <text x="18" y="162"><tspan fill="#00F0FF">&#9656;</tspan> Algorithms</text>
+      <text x="18" y="182"><tspan fill="#00F0FF">&#9656;</tspan> Problem Solving</text>
+    </g>
+  </g>
+
+  <!-- Chevron 1 -> 2 -->
+  <path d="M 297 154 L 309 163 L 297 172" fill="none" stroke="#00F0FF" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ================= PHASE 02 ================= -->
+  <g transform="translate(318, 60)">
+    <rect x="0" y="0" width="268" height="206" rx="11" fill="url(#pCard)" stroke="#3B82F6" stroke-opacity="0.58" stroke-width="1.2"/>
+    <rect x="0" y="0" width="268" height="4" rx="2" fill="#3B82F6"/>
+    <text x="18" y="28" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="1.6" fill="#60A5FA">PHASE 02</text>
+    <text x="18" y="50" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#F8FAFC">BACKEND</text>
+    <text x="18" y="67" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#93C5FD">DEVELOPMENT</text>
+    <line x1="18" y1="79" x2="250" y2="79" stroke="#1E3A5F" stroke-width="1"/>
+    <g font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.9" fill="#CBD5E1">
+      <text x="18" y="100"><tspan fill="#3B82F6">&#9656;</tspan> Django &amp; FastAPI</text>
+      <text x="18" y="119"><tspan fill="#3B82F6">&#9656;</tspan> REST API Development</text>
+      <text x="18" y="138"><tspan fill="#3B82F6">&#9656;</tspan> Authentication</text>
+      <text x="18" y="157"><tspan fill="#3B82F6">&#9656;</tspan> SQL</text>
+      <text x="18" y="176"><tspan fill="#3B82F6">&#9656;</tspan> Database Management</text>
+    </g>
+  </g>
+
+  <!-- Chevron 2 -> 3 -->
+  <path d="M 593 154 L 605 163 L 593 172" fill="none" stroke="#A855F7" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ================= PHASE 03 ================= -->
+  <g transform="translate(614, 60)">
+    <rect x="0" y="0" width="268" height="206" rx="11" fill="url(#pCard)" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.2"/>
+    <rect x="0" y="0" width="268" height="4" rx="2" fill="#A855F7"/>
+    <text x="18" y="28" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="1.6" fill="#C084FC">PHASE 03</text>
+    <text x="18" y="50" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#F8FAFC">GENERATIVE</text>
+    <text x="18" y="67" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#D8B4FE">AI</text>
+    <line x1="18" y1="79" x2="250" y2="79" stroke="#1E3A5F" stroke-width="1"/>
+    <g font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.4" fill="#CBD5E1">
+      <text x="18" y="99"><tspan fill="#A855F7">&#9656;</tspan> LLM Fundamentals</text>
+      <text x="18" y="116"><tspan fill="#A855F7">&#9656;</tspan> Prompt Engineering</text>
+      <text x="18" y="133"><tspan fill="#A855F7">&#9656;</tspan> OpenAI &amp; Gemini APIs</text>
+      <text x="18" y="150"><tspan fill="#A855F7">&#9656;</tspan> Embeddings</text>
+      <text x="18" y="167"><tspan fill="#A855F7">&#9656;</tspan> RAG</text>
+      <text x="18" y="184"><tspan fill="#A855F7">&#9656;</tspan> LangChain &amp; LangGraph</text>
+    </g>
+  </g>
+
+  <!-- Chevron 3 -> 4 -->
+  <path d="M 889 154 L 901 163 L 889 172" fill="none" stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ================= PHASE 04 ================= -->
+  <g transform="translate(910, 60)">
+    <rect x="0" y="0" width="268" height="206" rx="11" fill="url(#pCard)" stroke="#2DD4BF" stroke-opacity="0.58" stroke-width="1.2"/>
+    <rect x="0" y="0" width="268" height="4" rx="2" fill="#2DD4BF"/>
+    <text x="18" y="28" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="1.6" fill="#2DD4BF">PHASE 04</text>
+    <text x="18" y="50" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#F8FAFC">DEVELOPMENT</text>
+    <text x="18" y="67" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="14" font-weight="800" fill="#5EEAD4">WORKFLOW</text>
+    <line x1="18" y1="79" x2="250" y2="79" stroke="#1E3A5F" stroke-width="1"/>
+    <g font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.2" fill="#CBD5E1">
+      <text x="18" y="102"><tspan fill="#2DD4BF">&#9656;</tspan> Git</text>
+      <text x="18" y="122"><tspan fill="#2DD4BF">&#9656;</tspan> GitHub</text>
+      <text x="18" y="142"><tspan fill="#2DD4BF">&#9656;</tspan> Postman</text>
+      <text x="18" y="162"><tspan fill="#2DD4BF">&#9656;</tspan> Docker</text>
+      <text x="18" y="182"><tspan fill="#2DD4BF">&#9656;</tspan> Project Development</text>
+    </g>
+  </g>
+
+  <text x="600" y="283" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#475569">ROADMAP NOTE: LEARNING AREAS IN PROGRESS &#8212; NOT COMPLETED ACHIEVEMENTS</text>
+</svg>

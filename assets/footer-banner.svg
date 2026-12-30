@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="The journey has just begun. Building skills today. Creating impact tomorrow.">
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0A1026"/>
+      <stop offset="100%" stop-color="#110A29"/>
+    </linearGradient>
+    <linearGradient id="ftGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="ftGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#A855F7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ftGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E3A5F" stroke-width="0.5" stroke-opacity="0.32"/>
+    </pattern>
+  </defs>
+  <rect x="8" y="8" width="1184" height="160" rx="14" fill="url(#ftBg)"/>
+  <rect x="8" y="8" width="1184" height="160" rx="14" fill="url(#ftGrid)"/>
+  <rect x="8" y="8" width="1184" height="160" rx="14" fill="url(#ftGlow)"/>
+  <rect x="8" y="8" width="1184" height="160" rx="14" fill="none" stroke="url(#ftGrad)" stroke-width="1.5" stroke-opacity="0.72"/>
+
+  <!-- Top & bottom neon accent bars -->
+  <rect x="260" y="8" width="680" height="3" rx="1.5" fill="url(#ftGrad)"/>
+  <rect x="340" y="165" width="520" height="3" rx="1.5" fill="url(#ftGrad)"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 4 28 L 4 8 Q 4 4 8 4 L 28 4" fill="none" stroke="#00F0FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 1172 4 L 1192 4 Q 1196 4 1196 8 L 1196 28" fill="none" stroke="#A855F7" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 4 148 L 4 168 Q 4 172 8 172 L 28 172" fill="none" stroke="#00F0FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 1172 172 L 1192 172 Q 1196 172 1196 168 L 1196 148" fill="none" stroke="#A855F7" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Main Text -->
+  <text x="600" y="72" text-anchor="middle" font-family="'Segoe UI', 'Trebuchet MS', 'Inter', system-ui, sans-serif" font-size="31" font-weight="800" letter-spacing="4" fill="url(#ftGrad)">THE JOURNEY HAS JUST BEGUN.</text>
+  <!-- Secondary Text -->
+  <text x="600" y="106" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="14" letter-spacing="1.8" fill="#E2E8F0">Building skills today. Creating impact tomorrow.</text>
+  <!-- Hairline -->
+  <line x1="470" y1="124" x2="730" y2="124" stroke="#1E3A5F" stroke-width="1"/>
+  <!-- Signature -->
+  <text x="600" y="146" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="12.5" letter-spacing="0.8" fill="#94A3B8">Crafted with Python, curiosity, and ambition.</text>
+</svg>

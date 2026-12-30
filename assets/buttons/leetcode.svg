@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 44" width="186" height="44" role="img" aria-label="LeetCode">
+  <defs>
+    <linearGradient id="btnLc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1708"/>
+      <stop offset="100%" stop-color="#2E2009"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="183" height="41" rx="8" fill="url(#btnLc)" stroke="#F59E0B" stroke-width="1.5"/>
+  <!-- Stylized code bracket / LeetCode emblem -->
+  <g transform="translate(23, 22)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -3 -8 L -9 -1 L -3 6" stroke="#FBBF24" stroke-width="2.3"/>
+    <path d="M 3 -5 L 8 -1 L 3 3" stroke="#FDE68A" stroke-width="2"/>
+    <line x1="-1" y1="8" x2="7" y2="8" stroke="#F59E0B" stroke-width="2.3"/>
+    <circle cx="0" cy="-1" r="1.5" fill="#F59E0B" stroke="none"/>
+  </g>
+  <text x="106" y="26.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="12.5" font-weight="700" letter-spacing="2" fill="#FEF3C7">LEETCODE</text>
+</svg>

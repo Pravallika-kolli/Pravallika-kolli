@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-label="Featured Quests - Three planned project roadmap cards">
+  <defs>
+    <linearGradient id="fqBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0B1026"/>
+    </linearGradient>
+    <linearGradient id="qCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1633"/>
+      <stop offset="100%" stop-color="#070D20"/>
+    </linearGradient>
+    <linearGradient id="qBar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="qBar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="qBar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="356" rx="14" fill="url(#fqBg)" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Top Subtitle Bar -->
+  <text x="600" y="34" text-anchor="middle" font-family="'Segoe UI', 'Inter', sans-serif" font-size="14" font-style="italic" letter-spacing="0.6" fill="#94A3B8">&#8220;Every developer starts with their first quest.&#8221;</text>
+  <line x1="360" y1="48" x2="840" y2="48" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- ================= QUEST 01 ================= -->
+  <g transform="translate(24, 66)">
+    <rect x="0" y="0" width="368" height="236" rx="12" fill="url(#qCard)" stroke="#00F0FF" stroke-opacity="0.48" stroke-width="1.3" stroke-dasharray="8 4"/>
+    <rect x="0" y="0" width="368" height="4" rx="2" fill="url(#qBar1)"/>
+
+    <!-- Header tags -->
+    <text x="22" y="32" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#00F0FF">QUEST 01</text>
+    <rect x="256" y="16" width="90" height="22" rx="4" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="0.9"/>
+    <text x="301" y="30.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#FCD34D">PLANNED</text>
+
+    <!-- Title -->
+    <text x="22" y="68" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="17" font-weight="800" letter-spacing="0.6" fill="#F8FAFC">PYTHON BACKEND</text>
+    <text x="22" y="90" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="17" font-weight="800" letter-spacing="0.6" fill="#67E8F9">APPLICATION</text>
+
+    <line x1="22" y1="104" x2="346" y2="104" stroke="#1E3A5F" stroke-width="1"/>
+
+    <!-- Description -->
+    <g font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5" fill="#CBD5E1">
+      <text x="22" y="128">A planned backend development project</text>
+      <text x="22" y="147">focusing on Python, API development,</text>
+      <text x="22" y="166">database integration, and authentication.</text>
+    </g>
+
+    <!-- Future Update Slots -->
+    <g transform="translate(22, 188)" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.3" letter-spacing="0.7" fill="#64748B">
+      <rect x="0" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="51" y="16.5" text-anchor="middle">REPO: TBD</text>
+
+      <rect x="111" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="162" y="16.5" text-anchor="middle">STACK: TBD</text>
+
+      <rect x="222" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="273" y="16.5" text-anchor="middle">DEMO: TBD</text>
+    </g>
+  </g>
+
+  <!-- ================= QUEST 02 ================= -->
+  <g transform="translate(416, 66)">
+    <rect x="0" y="0" width="368" height="236" rx="12" fill="url(#qCard)" stroke="#2DD4BF" stroke-opacity="0.48" stroke-width="1.3" stroke-dasharray="8 4"/>
+    <rect x="0" y="0" width="368" height="4" rx="2" fill="url(#qBar2)"/>
+
+    <text x="22" y="32" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#2DD4BF">QUEST 02</text>
+    <rect x="256" y="16" width="90" height="22" rx="4" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="0.9"/>
+    <text x="301" y="30.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#FCD34D">PLANNED</text>
+
+    <text x="22" y="68" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="17" font-weight="800" letter-spacing="0.6" fill="#F8FAFC">REST API &amp; DATABASE</text>
+    <text x="22" y="90" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="17" font-weight="800" letter-spacing="0.6" fill="#5EEAD4">ENGINEERING</text>
+
+    <line x1="22" y1="104" x2="346" y2="104" stroke="#1E3A5F" stroke-width="1"/>
+
+    <g font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5" fill="#CBD5E1">
+      <text x="22" y="128">A planned application exploring REST API</text>
+      <text x="22" y="147">architecture, database operations, and</text>
+      <text x="22" y="166">backend development.</text>
+    </g>
+
+    <g transform="translate(22, 188)" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.3" letter-spacing="0.7" fill="#64748B">
+      <rect x="0" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="51" y="16.5" text-anchor="middle">REPO: TBD</text>
+
+      <rect x="111" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="162" y="16.5" text-anchor="middle">STACK: TBD</text>
+
+      <rect x="222" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="273" y="16.5" text-anchor="middle">DEMO: TBD</text>
+    </g>
+  </g>
+
+  <!-- ================= QUEST 03 ================= -->
+  <g transform="translate(808, 66)">
+    <rect x="0" y="0" width="368" height="236" rx="12" fill="url(#qCard)" stroke="#A855F7" stroke-opacity="0.52" stroke-width="1.3" stroke-dasharray="8 4"/>
+    <rect x="0" y="0" width="368" height="4" rx="2" fill="url(#qBar3)"/>
+
+    <text x="22" y="32" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#C084FC">QUEST 03</text>
+    <rect x="256" y="16" width="90" height="22" rx="4" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="0.9"/>
+    <text x="301" y="30.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#FCD34D">PLANNED</text>
+
+    <text x="22" y="68" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="17" font-weight="800" letter-spacing="0.6" fill="#F8FAFC">GENERATIVE AI</text>
+    <text x="22" y="90" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="17" font-weight="800" letter-spacing="0.6" fill="#D8B4FE">APPLICATION</text>
+
+    <line x1="22" y1="104" x2="346" y2="104" stroke="#1E3A5F" stroke-width="1"/>
+
+    <g font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5" fill="#CBD5E1">
+      <text x="22" y="128">A planned AI-powered application exploring</text>
+      <text x="22" y="147">LLM integration, prompt engineering, and</text>
+      <text x="22" y="166">RAG concepts.</text>
+    </g>
+
+    <g transform="translate(22, 188)" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9.3" letter-spacing="0.7" fill="#64748B">
+      <rect x="0" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="51" y="16.5" text-anchor="middle">REPO: TBD</text>
+
+      <rect x="111" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="162" y="16.5" text-anchor="middle">STACK: TBD</text>
+
+      <rect x="222" y="0" width="102" height="26" rx="5" fill="#060C1D" stroke="#334155" stroke-dasharray="3 2"/>
+      <text x="273" y="16.5" text-anchor="middle">DEMO: TBD</text>
+    </g>
+  </g>
+
+  <!-- Subtle Bottom Message -->
+  <text x="600" y="334" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.5" letter-spacing="1.4" fill="#67E8F9">STATUS: 0 COMPLETED &#183; 3 PLANNED // <tspan fill="#94A3B8">New quests are being prepared. Stay tuned.</tspan></text>
+</svg>

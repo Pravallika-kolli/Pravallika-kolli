@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-label="Education Timeline - Character Development">
+  <defs>
+    <linearGradient id="edBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0B1026"/>
+    </linearGradient>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="45%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <linearGradient id="btechBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="edGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="246" rx="14" fill="url(#edBg)" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Horizontal Progression Track -->
+  <line x1="170" y1="54" x2="1030" y2="54" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="170" y1="54" x2="990" y2="54" stroke="url(#trackGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Track Chevrons -->
+  <path d="M 382 48 L 390 54 L 382 60" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 762 48 L 770 54 L 762 60" fill="none" stroke="#00F0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Nodes on Track -->
+  <!-- Node 1: School -->
+  <g transform="translate(200, 54)">
+    <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#0B1228" stroke="#64748B" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="4" fill="#64748B"/>
+    <line x1="0" y1="16" x2="0" y2="34" stroke="#334155" stroke-width="1.2" stroke-dasharray="3 3"/>
+  </g>
+  <!-- Node 2: Intermediate -->
+  <g transform="translate(574, 54)">
+    <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#0B1228" stroke="#3B82F6" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="4" fill="#60A5FA"/>
+    <line x1="0" y1="16" x2="0" y2="34" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 3"/>
+  </g>
+  <!-- Node 3: B.Tech CSE (Highlighted Main Milestone) -->
+  <g transform="translate(974, 54)">
+    <polygon points="0,-21 18,-10.5 18,10.5 0,21 -18,10.5 -18,-10.5" fill="#071B2E" stroke="#00F0FF" stroke-width="2" filter="url(#edGlow)"/>
+    <circle cx="0" cy="0" r="5" fill="#00F0FF"/>
+    <line x1="0" y1="21" x2="0" y2="34" stroke="#00F0FF" stroke-width="1.5"/>
+  </g>
+
+  <!-- Card 1: School (Editable Placeholder) -->
+  <g transform="translate(34, 88)">
+    <rect x="0" y="0" width="332" height="130" rx="10" fill="#0A1124" stroke="#334155" stroke-width="1.2" stroke-dasharray="6 3"/>
+    <text x="20" y="28" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.6" fill="#94A3B8">STAGE 01 // SCHOOL</text>
+    <text x="20" y="56" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="16" font-weight="700" fill="#E2E8F0">Secondary Education</text>
+    <text x="20" y="82" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11" fill="#64748B">[ ADD SCHOOL NAME ]</text>
+    <text x="20" y="106" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" fill="#475569">YEAR: [ TBD ] &#183; EDITABLE SLOT</text>
+  </g>
+
+  <!-- Card 2: Intermediate (Editable Placeholder) -->
+  <g transform="translate(408, 88)">
+    <rect x="0" y="0" width="332" height="130" rx="10" fill="#0B132B" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 3"/>
+    <text x="20" y="28" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.6" fill="#60A5FA">STAGE 02 // INTERMEDIATE</text>
+    <text x="20" y="56" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="16" font-weight="700" fill="#E2E8F0">Intermediate Education</text>
+    <text x="20" y="82" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11" fill="#94A3B8">[ ADD INTERMEDIATE COLLEGE ]</text>
+    <text x="20" y="106" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" fill="#64748B">YEAR: [ TBD ] &#183; EDITABLE SLOT</text>
+  </g>
+
+  <!-- Card 3: B.Tech CSE 2026 (Main Education) -->
+  <g transform="translate(782, 88)">
+    <rect x="0" y="0" width="384" height="130" rx="10" fill="#0C1734" stroke="url(#btechBorder)" stroke-width="1.8"/>
+    <rect x="0" y="0" width="384" height="4" rx="2" fill="url(#btechBorder)"/>
+    <text x="20" y="28" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.6" fill="#00F0FF">STAGE 03 // MAIN DEGREE</text>
+    <rect x="276" y="13" width="88" height="22" rx="4" fill="#00F0FF" fill-opacity="0.14" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="320" y="27.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10" font-weight="700" fill="#67E8F9">CLASS 2026</text>
+
+    <text x="20" y="55" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="16.5" font-weight="800" fill="#F8FAFC">B.Tech &#8211; Computer Science Engg.</text>
+    <text x="20" y="81" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11" fill="#C084FC">[ ADD ENGINEERING COLLEGE ]</text>
+    <text x="20" y="106" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" fill="#94A3B8">GRADUATION YEAR: <tspan fill="#E2E8F0" font-weight="700">2026</tspan> &#183; HYDERABAD, INDIA</text>
+  </g>
+</svg>

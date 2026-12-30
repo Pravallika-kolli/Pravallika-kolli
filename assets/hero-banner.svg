@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Pravallika Kolli - Python Developer and GenAI Enthusiast">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="48%" stop-color="#080E24"/>
+      <stop offset="100%" stop-color="#0C0A24"/>
+    </linearGradient>
+    <radialGradient id="cyanAura" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleAura" cx="20%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#67E8F9"/>
+      <stop offset="78%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="hexFaceTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="hexFaceLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0B1228" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="hexFaceRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.72"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E3A5F" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1184" height="344" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect x="8" y="8" width="1184" height="344" fill="url(#bgGrad)"/>
+    <rect x="8" y="8" width="1184" height="344" fill="url(#grid)"/>
+    <rect x="8" y="8" width="1184" height="344" fill="url(#cyanAura)"/>
+    <rect x="8" y="8" width="1184" height="344" fill="url(#purpleAura)"/>
+
+    <!-- Perspective Cyber Floor Lines -->
+    <g stroke="#00F0FF" stroke-opacity="0.10" stroke-width="1">
+      <line x1="0" y1="298" x2="1200" y2="298"/>
+      <line x1="0" y1="316" x2="1200" y2="316"/>
+      <line x1="0" y1="338" x2="1200" y2="338"/>
+      <line x1="600" y1="286" x2="40" y2="360"/>
+      <line x1="600" y1="286" x2="260" y2="360"/>
+      <line x1="600" y1="286" x2="460" y2="360"/>
+      <line x1="600" y1="286" x2="740" y2="360"/>
+      <line x1="600" y1="286" x2="940" y2="360"/>
+      <line x1="600" y1="286" x2="1160" y2="360"/>
+    </g>
+
+    <!-- Diagonal Speed Accents -->
+    <path d="M 740 8 L 785 8 L 690 120 L 645 120 Z" fill="#00F0FF" fill-opacity="0.03"/>
+    <path d="M 810 8 L 832 8 L 737 120 L 715 120 Z" fill="#A855F7" fill-opacity="0.04"/>
+
+    <!-- Subtle Star / Data Nodes -->
+    <g fill="#67E8F9">
+      <circle cx="95" cy="95" r="1.4" opacity="0.5"/>
+      <circle cx="620" cy="72" r="1.2" opacity="0.45"/>
+      <circle cx="710" cy="240" r="1.5" opacity="0.4"/>
+      <circle cx="1115" cy="90" r="1.6" opacity="0.5"/>
+      <circle cx="1095" cy="272" r="1.2" opacity="0.45"/>
+      <circle cx="525" cy="278" r="1.2" opacity="0.35"/>
+    </g>
+    <g fill="#C084FC">
+      <circle cx="185" cy="285" r="1.3" opacity="0.45"/>
+      <circle cx="680" cy="145" r="1.1" opacity="0.4"/>
+      <circle cx="845" cy="74" r="1.4" opacity="0.5"/>
+      <circle cx="1142" cy="196" r="1.2" opacity="0.4"/>
+    </g>
+
+    <!-- Top HUD Telemetry Strip -->
+    <rect x="8" y="8" width="1184" height="38" fill="#060B1A" fill-opacity="0.82"/>
+    <line x1="8" y1="46" x2="1192" y2="46" stroke="url(#borderGrad)" stroke-width="1" stroke-opacity="0.45"/>
+
+    <circle cx="34" cy="27" r="4" fill="#00F0FF" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="31" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#00F0FF">PLAYER 01 // DEVELOPER</text>
+
+    <line x1="252" y1="18" x2="252" y2="36" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="268" y="31" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.8" letter-spacing="1.2" fill="#94A3B8">CLASS: <tspan fill="#E2E8F0">COMPUTER SCIENCE ENGINEER</tspan></text>
+
+    <line x1="560" y1="18" x2="560" y2="36" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="578" cy="27" r="3.5" fill="#2DD4BF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="590" y="31" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.8" letter-spacing="1.2" fill="#2DD4BF">STATUS: OPEN TO OPPORTUNITIES</text>
+
+    <line x1="858" y1="18" x2="858" y2="36" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="874" y="31" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.8" letter-spacing="1.2" fill="#94A3B8">LOC: <tspan fill="#E2E8F0">HYDERABAD, INDIA</tspan></text>
+
+    <line x1="1062" y1="18" x2="1062" y2="36" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="1076" y="16" width="96" height="22" rx="4" fill="#A855F7" fill-opacity="0.16" stroke="#A855F7" stroke-width="0.9"/>
+    <text x="1124" y="31" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.2" font-weight="700" letter-spacing="1.2" fill="#D8B4FE">LVL: FRESHER</text>
+
+    <!-- Left Content Zone -->
+    <g transform="translate(56, 86)">
+      <!-- Eyebrow HUD Tag -->
+      <rect x="0" y="0" width="248" height="26" rx="4" fill="#00F0FF" fill-opacity="0.08" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="14" y="17" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#67E8F9">&gt;_ SYSTEM ONLINE // 2026</text>
+
+      <!-- Main Hero Name -->
+      <text x="0" y="96" font-family="'Segoe UI', 'Trebuchet MS', 'Inter', system-ui, sans-serif" font-size="60" font-weight="800" letter-spacing="4" fill="#00F0FF" opacity="0.22" filter="url(#glowCyan)">PRAVALLIKA KOLLI</text>
+      <text x="0" y="96" font-family="'Segoe UI', 'Trebuchet MS', 'Inter', system-ui, sans-serif" font-size="60" font-weight="800" letter-spacing="4" fill="url(#nameGrad)">PRAVALLIKA KOLLI</text>
+
+      <!-- Neon Underline Accent -->
+      <rect x="0" y="112" width="380" height="3" rx="1.5" fill="url(#borderGrad)"/>
+      <rect x="390" y="112" width="46" height="3" rx="1.5" fill="#00F0FF" fill-opacity="0.5"/>
+      <rect x="444" y="112" width="14" height="3" rx="1.5" fill="#A855F7" fill-opacity="0.7"/>
+
+      <!-- Subtitle -->
+      <text x="0" y="147" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="18.5" font-weight="700" letter-spacing="2.8" fill="#E2E8F0">PYTHON DEVELOPER <tspan fill="#00F0FF">//</tspan> <tspan fill="#C084FC">GENAI ENTHUSIAST</tspan></text>
+
+      <!-- Tagline -->
+      <text x="0" y="182" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="16" font-style="italic" letter-spacing="0.5" fill="#94A3B8">&#8220;Learning. Building. Evolving. Engineering my future.&#8221;</text>
+
+      <!-- Compact HUD Pill Specs -->
+      <g transform="translate(0, 206)" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="10.8" letter-spacing="1.1">
+        <rect x="0" y="0" width="166" height="28" rx="5" fill="#0B1228" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="14" cy="14" r="3" fill="#00F0FF"/>
+        <text x="25" y="18" fill="#CBD5E1">B.TECH CSE &#183; 2026</text>
+
+        <rect x="178" y="0" width="168" height="28" rx="5" fill="#0B1228" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="192" cy="14" r="3" fill="#A855F7"/>
+        <text x="203" y="18" fill="#CBD5E1">HYDERABAD, INDIA</text>
+
+        <rect x="358" y="0" width="182" height="28" rx="5" fill="#0B1228" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="372" cy="14" r="3" fill="#2DD4BF"/>
+        <text x="383" y="18" fill="#99F6E4">FIRST IT ROLE SEEKER</text>
+      </g>
+    </g>
+
+    <!-- Right Side 3D Geometric Core Illustration -->
+    <g transform="translate(965, 198)">
+      <!-- Outer Orbital Rings -->
+      <circle cx="0" cy="0" r="118" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="6 8"/>
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="42 18 8 18">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="84" fill="none" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="16 14">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Orbital Data Nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+        <circle cx="102" cy="0" r="4" fill="#00F0FF" filter="url(#softGlow)"/>
+        <circle cx="-102" cy="0" r="3" fill="#A855F7" filter="url(#softGlow)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+        <circle cx="0" cy="-84" r="3" fill="#2DD4BF" filter="url(#softGlow)"/>
+      </g>
+
+      <!-- Outer Wireframe Hexagon -->
+      <polygon points="0,-72 62.3,-36 62.3,36 0,72 -62.3,36 -62.3,-36" fill="#070B1A" fill-opacity="0.6" stroke="url(#borderGrad)" stroke-width="1.6"/>
+
+      <!-- 3D Isometric Cube Faces -->
+      <polygon points="0,-54 46.8,-27 0,0 -46.8,-27" fill="url(#hexFaceTop)" stroke="#00F0FF" stroke-width="1.2"/>
+      <polygon points="-46.8,-27 0,0 0,54 -46.8,27" fill="url(#hexFaceLeft)" stroke="#38BDF8" stroke-width="1.1"/>
+      <polygon points="46.8,-27 0,0 0,54 46.8,27" fill="url(#hexFaceRight)" stroke="#C084FC" stroke-width="1.1"/>
+
+      <!-- Floating Inner Isometric Prism -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-2;0,3;0,-2" dur="4.5s" repeatCount="indefinite"/>
+        <polygon points="0,-24 22,-11 0,2 -22,-11" fill="#00F0FF" fill-opacity="0.28" stroke="#67E8F9" stroke-width="1"/>
+        <polygon points="-22,-11 0,2 0,24 -22,11" fill="#3B82F6" fill-opacity="0.30" stroke="#60A5FA" stroke-width="0.9"/>
+        <polygon points="22,-11 0,2 0,24 22,11" fill="#A855F7" fill-opacity="0.36" stroke="#D8B4FE" stroke-width="0.9"/>
+        <circle cx="0" cy="2" r="3.2" fill="#FFFFFF" filter="url(#glowCyan)"/>
+      </g>
+
+      <!-- Radial Telemetry Ticks -->
+      <g stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.2">
+        <line x1="0" y1="-124" x2="0" y2="-112"/>
+        <line x1="0" y1="112" x2="0" y2="124"/>
+        <line x1="-124" y1="0" x2="-112" y2="0"/>
+        <line x1="112" y1="0" x2="124" y2="0"/>
+      </g>
+
+      <!-- Small Core Callouts -->
+      <text x="86" y="-92" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9" letter-spacing="1.2" fill="#67E8F9">CORE // PY</text>
+      <line x1="58" y1="-64" x2="82" y2="-88" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="0.8"/>
+      <text x="-152" y="98" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9" letter-spacing="1.2" fill="#C084FC">AI // RAG</text>
+      <line x1="-58" y1="54" x2="-88" y2="88" stroke="#A855F7" stroke-opacity="0.55" stroke-width="0.8"/>
+      <text x="74" y="106" font-family="'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace" font-size="9" letter-spacing="1.2" fill="#2DD4BF">ID // PK-01</text>
+    </g>
+
+    <!-- Bottom Energy Bar -->
+    <rect x="8" y="346" width="1184" height="6" fill="url(#borderGrad)" opacity="0.85"/>
+  </g>
+
+  <!-- Outer Glowing Border -->
+  <rect x="8" y="8" width="1184" height="344" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" stroke-opacity="0.72"/>
+
+  <!-- Futuristic Corner Brackets -->
+  <g stroke="#00F0FF" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 4 28 L 4 8 Q 4 4 8 4 L 30 4"/>
+    <path d="M 4 332 L 4 352 Q 4 356 8 356 L 30 356"/>
+  </g>
+  <g stroke="#A855F7" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 1170 4 L 1192 4 Q 1196 4 1196 8 L 1196 28"/>
+    <path d="M 1170 356 L 1192 356 Q 1196 356 1196 352 L 1196 332"/>
+  </g>
+</svg>
